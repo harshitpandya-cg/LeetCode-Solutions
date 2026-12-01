@@ -86,6 +86,7 @@
 | [0171-excel-sheet-column-number](https://github.com/harshitpandya-cg/LeetCode-Solutions/tree/master/0171-excel-sheet-column-number) |
 | [0189-rotate-array](https://github.com/harshitpandya-cg/LeetCode-Solutions/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/harshitpandya-cg/LeetCode-Solutions/tree/master/0202-happy-number) |
+| [0204-count-primes](https://github.com/harshitpandya-cg/LeetCode-Solutions/tree/master/0204-count-primes) |
 | [0258-add-digits](https://github.com/harshitpandya-cg/LeetCode-Solutions/tree/master/0258-add-digits) |
 | [0268-missing-number](https://github.com/harshitpandya-cg/LeetCode-Solutions/tree/master/0268-missing-number) |
 | [0292-nim-game](https://github.com/harshitpandya-cg/LeetCode-Solutions/tree/master/0292-nim-game) |
@@ -302,6 +303,7 @@
 | [0136-single-number](https://github.com/harshitpandya-cg/LeetCode-Solutions/tree/master/0136-single-number) |
 | [0164-maximum-gap](https://github.com/harshitpandya-cg/LeetCode-Solutions/tree/master/0164-maximum-gap) |
 | [0189-rotate-array](https://github.com/harshitpandya-cg/LeetCode-Solutions/tree/master/0189-rotate-array) |
+| [0204-count-primes](https://github.com/harshitpandya-cg/LeetCode-Solutions/tree/master/0204-count-primes) |
 | [0217-contains-duplicate](https://github.com/harshitpandya-cg/LeetCode-Solutions/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/harshitpandya-cg/LeetCode-Solutions/tree/master/0219-contains-duplicate-ii) |
 | [0228-summary-ranges](https://github.com/harshitpandya-cg/LeetCode-Solutions/tree/master/0228-summary-ranges) |
@@ -408,6 +410,7 @@
 ## Enumeration
 |  |
 | ------- |
+| [0204-count-primes](https://github.com/harshitpandya-cg/LeetCode-Solutions/tree/master/0204-count-primes) |
 | [1995-count-special-quadruplets](https://github.com/harshitpandya-cg/LeetCode-Solutions/tree/master/1995-count-special-quadruplets) |
 | [2443-sum-of-number-and-its-reverse](https://github.com/harshitpandya-cg/LeetCode-Solutions/tree/master/2443-sum-of-number-and-its-reverse) |
 | [3345-smallest-divisible-digit-product-i](https://github.com/harshitpandya-cg/LeetCode-Solutions/tree/master/3345-smallest-divisible-digit-product-i) |
@@ -568,6 +571,7 @@
 ## Number Theory
 |  |
 | ------- |
+| [0204-count-primes](https://github.com/harshitpandya-cg/LeetCode-Solutions/tree/master/0204-count-primes) |
 | [0258-add-digits](https://github.com/harshitpandya-cg/LeetCode-Solutions/tree/master/0258-add-digits) |
 | [1201-ugly-number-iii](https://github.com/harshitpandya-cg/LeetCode-Solutions/tree/master/1201-ugly-number-iii) |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/harshitpandya-cg/LeetCode-Solutions/tree/master/3116-kth-smallest-amount-with-single-denomination-combination) |
@@ -695,4 +699,16 @@
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/harshitpandya-cg/LeetCode-Solutions/tree/master/1201-ugly-number-iii) |
+## Primality Test
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/harshitpandya-cg/LeetCode-Solutions/tree/master/0204-count-primes) |
+## Sieve Theory
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/harshitpandya-cg/LeetCode-Solutions/tree/master/0204-count-primes) |
+## Prime Number Sieve
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/harshitpandya-cg/LeetCode-Solutions/tree/master/0204-count-primes) |
 <!---LeetCode Topics End-->
